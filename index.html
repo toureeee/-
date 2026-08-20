@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الإحصاء الوطني لمراكز القرآن الكريم في مالي</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background: #0b5d3b;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #0b5d3b;
+      border-bottom: 2px solid #0b5d3b;
+      padding-bottom: 8px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 7px;
+      box-sizing: border-box;
+      font-size: 15px;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 14px;
+      background: #0b5d3b;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #08472e;
+    }
+
+    .note {
+      background: #eef7f2;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>الإحصاء الوطني لمراكز وحلقات تحفيظ القرآن الكريم في مالي</h1>
+  <p>استمارة تسجيل وإحصاء مراكز تحفيظ القرآن الكريم</p>
+</header>
+
+<div class="container">
+
+  <div class="note">
+    نرجو من المسؤول عن المركز تعبئة المعلومات بدقة، وذلك للمساهمة في إعداد
+    إحصائية شاملة لمراكز وحلقات تحفيظ القرآن الكريم في مالي.
+  </div>
+
+  <h2>معلومات المركز</h2>
+
+  <form>
+
+    <label>اسم المركز</label>
+    <input type="text" placeholder="اكتب اسم المركز" required>
+
+    <label>الولاية / المنطقة</label>
+    <input type="text" placeholder="مثال: Bamako" required>
+
+    <label>الدائرة</label>
+    <input type="text" placeholder="اسم الدائرة">
+
+    <label>البلدية</label>
+    <input type="text" placeholder="اسم البلدية">
+
+    <label>الحي أو القرية</label>
+    <input type="text" placeholder="اسم الحي أو القرية">
+
+    <label>سنة تأسيس المركز</label>
+    <input type="number" placeholder="مثال: 2018">
+
+    <h2>معلومات المسؤول</h2>
+
+    <label>اسم المسؤول عن المركز</label>
+    <input type="text" placeholder="الاسم الكامل" required>
+
+    <label>رقم الهاتف</label>
+    <input type="tel" placeholder="رقم الهاتف" required>
+
+    <h2>الإحصائيات</h2>
+
+    <label>عدد الطلاب</label>
+    <input type="number" min="0" placeholder="0">
+
+    <label>عدد الطالبات</label>
+    <input type="number" min="0" placeholder="0">
+
+    <label>عدد المدرسين</label>
+    <input type="number" min="0" placeholder="0">
+
+    <label>عدد المدرسات</label>
+    <input type="number" min="0" placeholder="0">
+
+    <button type="submit">
+      إرسال معلومات المركز
+    </button>
+
+  </form>
+
+</div>
+
+<footer>
+  الإحصاء الوطني لمراكز وحلقات تحفيظ القرآن الكريم في مالي
+</footer>
+
+</body>
+</html>
